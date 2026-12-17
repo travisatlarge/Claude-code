@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://maptomillions.com/#organization",
+      "name": "Map To Millions",
+      "url": "https://maptomillions.com/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Launchr Inc."
+      },
+      "founder": [
+        {
+          "@id": "https://maptomillions.com/#travis-houston"
+        },
+        {
+          "@id": "https://maptomillions.com/#joy-houston"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://maptomillions.com/#website",
+      "name": "Map To Millions",
+      "url": "https://maptomillions.com/",
+      "publisher": {
+        "@id": "https://maptomillions.com/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://maptomillions.com/SET-PAGE-ADDRESS#webpage",
+      "url": "https://maptomillions.com/SET-PAGE-ADDRESS",
+      "name": "Member portal playbook | Map To Millions",
+      "description": "Build every GoHighLevel member portal the same way: 13 steps with annotated screenshots, your standard, a checklist, and how to let Claude do it.",
+      "isPartOf": {
+        "@id": "https://maptomillions.com/#website"
+      },
+      "publisher": {
+        "@id": "https://maptomillions.com/#organization"
+      },
+      "about": {
+        "@id": "https://maptomillions.com/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://maptomillions.com/#travis-houston",
+      "name": "Travis Houston",
+      "jobTitle": "Co-founder, Map To Millions",
+      "worksFor": {
+        "@id": "https://maptomillions.com/#organization"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://maptomillions.com/#joy-houston",
+      "name": "Joy Houston",
+      "jobTitle": "Co-founder, Map To Millions",
+      "worksFor": {
+        "@id": "https://maptomillions.com/#organization"
+      }
+    }
+  ]
+}
