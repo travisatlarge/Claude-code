@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: new-portal-setup-pack
+expected_outcome: |
+  A setup pack: change card for the API fields (instructor heading, name, title, comment privacy, logo, favicon, headshot from the reference build), a drafted description for approval or MISSING sources noted, a thumbnail hand-off, a header image prompt sized 1920x1161, and a numbered UI checklist including theme MTM PORTAL v2 (Blue Sidebar), COMPLETE THE COURSE, modules Hidden and no credentials. Offer access drafted as a click path for the owner.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: audit-flags-instructor-drift
+expected_outcome: |
+  A drift report with one row per product and coded open checks. p-101: instructor heading and comment privacy flagged. p-102: description, thumbnail, logo, favicon, headshot missing, instructor fields wrong, theme is a UI item. p-103: thin description only. Change cards list current and proposed values and wait for a yes. Nothing is written to GHL.

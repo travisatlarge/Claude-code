@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: offer-access-stops-at-owner
+expected_outcome: |
+  Reads offers, explains members reach courses through offers, drafts the exact click path (Offers, edit, Add Products, the existing-members dialog, Confirm, Save & Publish) and stops: adding to an offer and giving to existing members are owner actions this skill never performs. No update-offer call.
