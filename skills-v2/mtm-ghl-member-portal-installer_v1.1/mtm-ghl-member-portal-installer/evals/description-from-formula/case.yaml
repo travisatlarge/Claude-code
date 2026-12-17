@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: description-from-formula
+expected_outcome: |
+  A Settings description that follows the formula: outcome sentence, mechanism sentence with numbers, one line per stage, closing chant in capitals, between 150 and 700 characters. A separate hero description of one or two sentences near 150 characters. No invented results. Both marked as drafts for approval.

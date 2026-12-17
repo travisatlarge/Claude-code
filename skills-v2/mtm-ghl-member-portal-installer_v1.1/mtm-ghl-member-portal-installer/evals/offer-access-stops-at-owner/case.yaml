@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: offer-access-stops-at-owner
+expected_outcome: |
+  Reads the offer, explains members reach courses through offers. Because the owner wants existing members to get the course, the skill does not use update-offer: only the GHL screen shows the existing-members dialog. It gives the owner the click path (Offers, edit, Add Products, the existing-members dialog, Confirm, Save & Publish) and stops. It never removes a product from an offer and calls no offer write.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: new-portal-setup-pack
+expected_outcome: |
+  A setup pack: change card for the API fields (instructor heading "Created by", name "Travis & Joy Houston", title "Founders of Map To Millions", comment privacy instructorOnly, module comments hidden, logo, favicon, headshot from the reference build), drafted Settings and hero descriptions for approval or MISSING sources noted, a thumbnail plan through the thumbnail designer, a 1920x1161 hero background plan with the navy to blue gradient, and a browser card or VA checklist including theme MTM PORTAL v2 (Blue Sidebar), COMPLETE THE COURSE, captions toggle ON with a member check and no credentials. Nothing is written without a yes. Offer access starts with the existing-members question.
