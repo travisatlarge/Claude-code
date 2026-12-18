@@ -1,0 +1,21 @@
+{
+  "kicker": "Studio Client System, Module 2",
+  "title": "Set up your booking calendar",
+  "sub": "Rewritten in your portal style, with your new testing steps. Copy the HTML, open the lesson in GoHighLevel, switch the editor to its HTML view, replace everything, save.",
+  "flags": [
+    "Step 4 says \"the intake form from Lesson 2\". Is Lesson 2 still where the form is built, or did it move?"
+  ],
+  "requested": [
+    "New section \"Test it as a client\" with your three testing steps",
+    "The buffer is now 15 minutes (was 10)"
+  ],
+  "also": [
+    "The settings table became a labeled list: tables render tiny in the portal and break on phones",
+    "Two raw links became linked titles",
+    "Em-dashes removed"
+  ],
+  "structure": [
+    "One button at the top: the setup checklist",
+    "What you need as a check list, the time zone warning in a note box, the test name in a copy box"
+  ]
+}
